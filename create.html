@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Create Blog</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="logo"><img class="lo-go" src="./assets/images-removebg-preview.png" alt="logo"></div>
+    <div>
+      <a href="feed.html">Feed</a>
+      <a href="create.html">Create</a>
+      <a href="signout.html">Logout</a>
+    </div>
+  </div>
+
+  <!-- Create Blog Editor -->
+  <div class="editor">
+    <h2>Create New Blog</h2>
+
+    <form>
+      <input type="text" placeholder="Blog Title" required>
+
+      <input type="text" placeholder="Image URL (optional)">
+
+      <textarea placeholder="Write your blog content here..." required></textarea>
+
+      <div class="actions">
+        <button type="submit">Publish</button>
+        <button type="reset">Clear</button>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>

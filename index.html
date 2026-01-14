@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>BLOG</title>
+   
+</head>
+<body>
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="logo"><img class="lo-go" src="./assets/images-removebg-preview.png" alt="logo"></div>
+    <div>
+      <a href="./feed.html">Feed</a>
+      <a href="./create.html">Create</a>
+      <a href="./signout.html">Logout</a>
+    </div>
+  </div>
+
+  <!-- Login / Signup Container -->
+  <div class="container" id="loginBox">
+    <h2>Login</h2>
+    <form>
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+    <a href="#" onclick="showSignup()">Don't have an account? Sign up</a>
+  </div>
+  
+  
+  <!-- Signup Container (hidden by default) -->
+  <div class="container" id="signupBox" style="display: none;">
+    <h2>Sign Up</h2>
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <input type="password" placeholder="Password" required>
+      <input type="password" placeholder="Confirm Password" required>
+      <button type="submit">Create Account</button>
+    </form>
+    <a href="#" onclick="showLogin()">Already have an account? Login</a>
+  </div>
+  
+  <!-- Feed -->
+  <div class="feed">
+    <div class="blog-card">
+      <h3>My First Blog Post</h3>
+      <div class="blog-meta">By John Doe · Jan 10, 2026</div>
+      <img src="https://www.shutterstock.com/image-photo/content-marketing-concept-abstract-high-600nw-1856850487.jpg" style="width: 100%;" alt="Blog Image">
+      <p>
+        Technology is evolving at an unprecedented pace, shaping how we build, communicate, and solve problems. 
+         modern web frameworks to cloud computing and artificial intelligence, developers today have powerful tools 
+          turn ideas into scalable solutions. Staying updated, writing clean code, and continuously learning new technologies
+           are essential for building efficient, secure, and future-ready applications in the digital era.
+      </p>
+    </div>
+
+    <div class="blog-card">
+      <h3>Another Blog Article</h3>
+      <div class="blog-meta">By Jane Smith · Jan 12, 2026</div>
+      <p>
+        Blogging is a great way to share knowledge and ideas with the world.
+      </p>
+    </div>
+  </div>
+
+  <!-- Create / Edit Blog Page -->
+  <div class="editor">
+    <h2>Create Blog</h2>
+    <form>
+      <input type="text" placeholder="Blog Title" required>
+      <input type="text" placeholder="Image URL">
+      <textarea placeholder="Write your blog content here..."></textarea>
+
+      <div class="actions">
+        <button type="submit">Publish</button>
+        <button type="button">Cancel</button>
+      </div>
+    </form>
+  </div>
+  
+  <script>
+    function showSignup() {
+      document.getElementById("loginBox").style.display = "none";
+      document.getElementById("signupBox").style.display = "block";
+    }
+
+    function showLogin() {
+      document.getElementById("signupBox").style.display = "none";
+      document.getElementById("loginBox").style.display = "block";
+    }
+  </script>
+    <script src="./auth.js"></script>
+   <script src="./blog.js"></script>
+   <script src="./firebase.js"></script>
+</body>
+</html>
